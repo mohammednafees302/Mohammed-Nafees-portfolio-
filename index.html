@@ -313,6 +313,114 @@ a:hover,button:hover{cursor:none}
   .frow{grid-template-columns:1fr}
   .sgrid,.igrid{grid-template-columns:1fr 1fr}
 }
+
+/* MOBILE RESPONSIVENESS PATCH — desktop styles above remain unchanged */
+@media (max-width: 768px) {
+  html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+  body { cursor: auto; }
+  a:hover, button:hover { cursor: pointer; }
+
+  .nav { padding-inline: 16px; }
+  .nc { width: 100%; min-width: 0; gap: 16px; }
+  .logo { min-width: 0; font-size: 1.05rem; }
+  .lb { width: 40px; height: 40px; flex: 0 0 40px; }
+  .hm { flex: 0 0 auto; }
+
+  .hero { min-height: auto; padding-top: var(--nav); overflow: clip; }
+  .hcon {
+    width: 100%; max-width: 100%; min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px; padding: 34px 18px 30px;
+  }
+  .hiw { width: 100%; min-width: 0; justify-content: center; order: -1; transform: none !important; }
+  .himc {
+    width: min(76vw, 290px); max-width: 100%;
+    height: auto; aspect-ratio: 0.82;
+  }
+  .himg { width: 100%; height: 100%; }
+  .oring { max-width: 100%; pointer-events: none; }
+  .or1 { width: min(92vw, 340px); height: min(92vw, 340px); }
+  .or2 { width: min(108vw, 400px); height: min(108vw, 400px); }
+  .or3 { width: min(124vw, 460px); height: min(124vw, 460px); }
+  .hcont { width: 100%; min-width: 0; text-align: center; transform: none !important; }
+  .hbadge { max-width: 100%; justify-content: center; white-space: normal; }
+  .htitle { font-size: clamp(2rem, 8.2vw, 2.8rem); line-height: 1.08; letter-spacing: -0.7px; overflow-wrap: anywhere; }
+  .hdesc { max-width: 100%; font-size: 0.98rem; line-height: 1.7; }
+  .htags { justify-content: center; gap: 9px; margin-bottom: 26px; }
+  .htag { padding: 7px 12px; font-size: 0.82rem; }
+  .hact { justify-content: center; gap: 12px; margin-bottom: 28px; }
+  .hact .btn { max-width: 100%; }
+  .hsc { width: 100%; justify-content: center; gap: 10px; }
+  .scard { min-width: 0; max-width: 100%; padding: 10px 12px; }
+  .sval { overflow-wrap: anywhere; }
+
+  .trs { width: 100%; max-width: 100%; min-width: 0; padding: 24px 16px; overflow: hidden; }
+  .trsl { text-align: center; font-size: 0.72rem; letter-spacing: 1.5px; }
+  .trl { width: 100%; max-width: 100%; min-width: 0; overflow: hidden; }
+  .trl-inner, .trl-inner2 { width: max-content; gap: 24px; }
+
+  .sec { padding: 64px 0; }
+  .con { width: 100%; max-width: 100%; min-width: 0; padding-inline: 18px; }
+  .sh { margin-bottom: 34px; }
+  .sh h2, .skgrid h2 { font-size: clamp(1.8rem, 7vw, 2.25rem); }
+  .sd { font-size: 0.95rem; }
+
+  .agrid, .skgrid, .cgrid, .fgrid, .pgrid, .tgrid {
+    width: 100%; min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+  .agrid > *, .skgrid > *, .cgrid > *, .fgrid > *,
+  .pgrid > *, .tgrid > * { min-width: 0; max-width: 100%; }
+  .acard, .aq, .educ, .skcat, .tbub, .certc, .tcard { min-width: 0; max-width: 100%; padding: 22px; }
+  .ahl, .educ-item, .educ-item p { min-width: 0; overflow-wrap: anywhere; }
+  .sgrid, .igrid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .sc2, .icard { min-width: 0; padding: 18px 10px; }
+  .sn, .inum { font-size: clamp(1.8rem, 8vw, 2.5rem); }
+  .slab, .ilab { font-size: 0.68rem; letter-spacing: 0.5px; }
+  .pcard { width: 100%; min-width: 0; }
+  .piw { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .psc { width: 100%; min-width: 0; padding: 18px; }
+  .psc h3, .psc p, .ttxt { overflow-wrap: anywhere; }
+  .bwrap { min-width: 0; }
+  .bub { max-width: 100%; overflow-wrap: anywhere; }
+  .sbh { gap: 12px; }
+  .sbh span:first-child { min-width: 0; overflow-wrap: anywhere; }
+  .sbbg { width: 100%; }
+  .fbot { gap: 16px; }
+  .cgrid form, .cgrid input, .cgrid textarea { width: 100%; min-width: 0; max-width: 100%; }
+}
+
+@media (max-width: 480px) {
+  :root { --nav: 68px; --pad: 64px; }
+  .nav { height: var(--nav); padding-inline: 14px; }
+  .nc { gap: 10px; }
+  .lb { width: 38px; height: 38px; flex-basis: 38px; }
+  .hcon { padding: 26px 16px 24px; gap: 24px; }
+  .himc { width: min(72vw, 260px); }
+  .htitle { font-size: clamp(1.85rem, 8vw, 2.35rem); }
+  .hdesc { font-size: 0.92rem; }
+  .hact { flex-direction: column; align-items: stretch; }
+  .hact .btn { width: 100%; justify-content: center; }
+  .hsc { flex-direction: column; align-items: stretch; }
+  .scard { width: 100%; justify-content: center; }
+  .con { padding-inline: 16px; }
+  .sec { padding: 56px 0; }
+  .acard, .aq, .educ, .skcat, .tbub, .certc, .tcard { padding: 18px; }
+  .sgrid, .igrid { gap: 10px; }
+  .sc2, .icard { padding: 16px 8px; }
+  .sn, .inum { font-size: 1.9rem; }
+  .aq p { padding-left: 8px; font-size: 0.95rem; }
+  .pcard { border-radius: 16px; }
+  .psc { padding: 16px; }
+  .slinks { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) and (max-width: 768px) {
+  .trl-inner { animation-duration: 40s; }
+  .hcont, .hiw { transform: none !important; }
+}
+
 </style>
 </head>
 <body>
